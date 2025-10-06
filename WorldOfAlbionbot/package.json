@@ -1,0 +1,16 @@
+{
+  "name": "worldofalbionbot",
+  "version": "1.0.0",
+  "description": "WorldOfAlbionbot - Team manager for Albion Online communities",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.11.0",
+    "dotenv": "^17.2.3",
+    "sqlite3": "^5.1.6"
+  }
+}
